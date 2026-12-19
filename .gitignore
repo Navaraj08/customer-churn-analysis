@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local raw data & generated outputs
+data/*.csv
+!data/README.md
+outputs/*.csv
+
+# Power BI temp / cache
+*.pbix.tmp
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
